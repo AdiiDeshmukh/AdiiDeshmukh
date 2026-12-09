@@ -141,25 +141,6 @@ Looking for collaborators!
 
 ---
 
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=adiideshmukh&bg_color=0d1117&color=58A6FF&line=1F6FEB&point=FFFFFF&area=true&hide_border=true"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=adiideshmukh&theme=algolia&no-frame=true&no-bg=true&margin-w=10"/>
-
-</p>
-
----
 
 # 📚 Currently Learning
 
